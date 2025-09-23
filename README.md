@@ -1,4 +1,4 @@
-vapehub/
+   vapehub/
 
 static/
 <!DOCTYPE html>
@@ -84,6 +84,6 @@ static/
       <a href="mailto:info@vapehubkenya.com" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-500">Email Us</a>
     </div>
   </section>
-
+<img src="static/image/vape1.jpg" alt="vape1" width="300">
   
   
