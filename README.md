@@ -1,5 +1,5 @@
 vapehub/
-[index.html](https://github.com/user-attachments/files/22490780/index.html)
+
 static/
 <!DOCTYPE html>
 <html lang="en">
